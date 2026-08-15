@@ -1,0 +1,6 @@
+Upstream repository: https://github.com/cellimnet/scellseg-publish
+Pinned commit: 84fe15876b629998e735f92bfa20ca173fd8bfbd
+Retrieved: 2026-08-12
+Included: source code, GUI assets, and run_net examples
+Excluded: model-weight files; project weights are currently missing
+Licences: LICENSE and LICENSE_of_Cellpose in third_party/scellseg-publish/

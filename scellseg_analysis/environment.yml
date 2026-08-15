@@ -1,0 +1,16 @@
+name: celegans-scellseg
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.7.4
+  - pip
+  - pandas
+  - openpyxl
+  - pillow
+  - pyyaml
+  - tifffile
+  - pip:
+      - -e ./third_party/scellseg-publish
+

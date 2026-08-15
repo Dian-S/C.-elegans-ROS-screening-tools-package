@@ -1,0 +1,7 @@
+-e ./third_party/scellseg-publish
+pandas
+openpyxl
+Pillow
+PyYAML
+tifffile
+

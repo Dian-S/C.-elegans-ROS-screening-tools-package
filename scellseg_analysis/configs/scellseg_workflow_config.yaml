@@ -1,0 +1,39 @@
+project:
+  segmentation_channel: w1
+  fluorescence_type: FITC
+  query_batches: 8
+  expected_query_images: 702
+  expected_mask_png: 702
+  expected_preview_png: 702
+  expected_single_worm_tiff_16bit: 4878
+  expected_single_worm_tiff_8bit: 4878
+  manually_reported_single_worm_count: 4886
+
+input_selection:
+  metadata_sheet: images
+  include_file_format: tif
+  include_filename_channel: w1
+  include_path_fragment: /raw_data/
+  exclude_path_fragment: /single_worm_data_7.8/
+  query_filename_suffix: _img.tif
+
+scellseg:
+  upstream_repository: https://github.com/cellimnet/scellseg-publish
+  pinned_commit: 84fe15876b629998e735f92bfa20ca173fd8bfbd
+  project_package_version: null
+  project_model_checkpoint: null
+  pretrained_or_finetuned: unknown
+  cell_diameter_px: null
+  model_match_threshold: null
+  cell_probability_threshold: null
+  second_channel: null
+  device: null
+
+postprocessing:
+  crop_size_px: [512, 512]
+  single_worm_bit_depth: 16
+  output_bit_depth: 8
+  imagej_version: null
+  imagej_macro: null
+  intensity_conversion_rule: null
+  exclusion_rule: null
